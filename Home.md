@@ -5,7 +5,7 @@
 
 
 # Project Milestones
-* Project 2 deliverables
-* UML DIAGRAM
+* Project 2 deliverables 
+hh. 
 
 
