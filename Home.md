@@ -4,7 +4,7 @@
 
 
 # Project Milestones
-# * Project 2 deliverables 
+* [CRC](https://github.com/charles01a1/CMPUT301LAB.wiki.git)
 
 
 
