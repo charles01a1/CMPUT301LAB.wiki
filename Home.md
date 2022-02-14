@@ -5,8 +5,6 @@
 
 # Project Milestones
 * Project 2 deliverables 
-1. [CRC](![Screen Shot 2022-02-13 at 10 32 16 PM](https://user-images.githubusercontent.com/73085118/153805811-f792c897-1b04-4)
-
-
+# nine
 
 
