@@ -6,6 +6,6 @@
 
 # Project Milestones
 * Project 2 deliverables
-UML DIAGRAM
+*UML DIAGRAM
 
 
