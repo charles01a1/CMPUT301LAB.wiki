@@ -4,8 +4,8 @@
 
 
 ** Project Milestones **
-* [CRC](https://github.com/charles01a1/CMPUT301LAB/wiki/CRC-Page)
-* yes
-* yes
+  * [CRC](https://github.com/charles01a1/CMPUT301LAB/wiki/CRC-Page)
+  * yes
+  * yes
 
 
